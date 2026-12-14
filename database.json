@@ -20,13 +20,13 @@
     {
       "id": "1",
       "empName": {
-        "firstName": "An",
-        "lastName": "Nguyen"
+        "firstName": "Mai",
+        "lastName": "Can"
       },
-      "empSalary": 18000000,
+      "empSalary": 38000000,
       "empGender": "Male",
       "empBirthdate": "1985-01-10",
-      "depId": 1,
+      "depId": 3,
       "supervisorId": null,
       "dependents": [
         {
@@ -91,8 +91,7 @@
       "empBirthdate": "1995-08-21",
       "depId": 2,
       "supervisorId": 2,
-      "dependents": [
-      ]
+      "dependents": []
     },
     {
       "id": "4",
@@ -103,7 +102,7 @@
       "empSalary": 12000000,
       "empGender": "Male",
       "empBirthdate": "1992-11-11",
-      "depId": 2,
+      "depId": 1,
       "supervisorId": 2,
       "dependents": [
         {
